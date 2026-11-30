@@ -34,6 +34,7 @@ hash-bait drop -t dc1 -c 10.10.14.7 -s public -u svc-reader -i eth0 --dry-run
 - [Usage, CLI reference, tested platforms & known issues](docs/USAGE.md)
 - [Rewrite analysis & behavior parity](docs/ANALYSIS.md)
 - [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
+- [Issues](https://github.com/Real-Fruit-Snacks/hash-bait/issues): questions and bug reports
 
 ## License
 
