@@ -10,7 +10,7 @@
   @keyframes air {from {transform:translateX(-25px)} to {transform:translateX(0)}}
   @keyframes flight {from {transform:translate(-16px,-2px)} to {transform:translate(0,0)}}
   @keyframes water {from {opacity:.65} to {opacity:1}}
-  @keyframes arrive {from {transform:translateY(9px)} to {transform:translateY(0)}}
+  @keyframes arrive {from {transform:translateY(-8px)} to {transform:translateY(0)}}
 }
 </style>
 <g transform="translate(-167 0) scale(.56)"><defs>
@@ -190,13 +190,13 @@
 <path d="M1130 127l146 -2-100 7Z" opacity=".24"/>
 <path d="M1113 98l122 -2-100 5Z" opacity=".24"/>
 <path d="M1017 110l108 -2-100 7Z" opacity=".24"/>
-</g><g transform="translate(-126 -84)"><g class="birds" fill="#132B43">
-<path transform="translate(1170 193) scale(1.2)" d="M-20-8Q-10-8 0 0Q9-12 25-12Q9-8 1 5Q-7-4-20-8Z"/>
-<path transform="translate(1216 170) scale(0.8)" d="M-20-8Q-10-8 0 0Q9-12 25-12Q9-8 1 5Q-7-4-20-8Z"/>
-<path transform="translate(1145 154) scale(0.6)" d="M-20-8Q-10-8 0 0Q9-12 25-12Q9-8 1 5Q-7-4-20-8Z"/>
-<path transform="translate(1250 200) scale(0.65)" d="M-20-8Q-10-8 0 0Q9-12 25-12Q9-8 1 5Q-7-4-20-8Z"/>
-<path transform="translate(1105 220) scale(0.55)" d="M-20-8Q-10-8 0 0Q9-12 25-12Q9-8 1 5Q-7-4-20-8Z"/>
-</g></g>
+</g><g class="birds" fill="#132B43">
+<path transform="translate(983 81) scale(1.06)" d="M-20-8Q-10-8 0 0Q9-12 25-12Q9-8 1 5Q-7-4-20-8Z"/>
+<path transform="translate(1051 53) scale(0.83)" d="M-20-8Q-10-8 0 0Q9-12 25-12Q9-8 1 5Q-7-4-20-8Z"/>
+<path transform="translate(934 57) scale(0.64)" d="M-20-8Q-10-8 0 0Q9-12 25-12Q9-8 1 5Q-7-4-20-8Z"/>
+<path transform="translate(1081 85) scale(0.65)" d="M-20-8Q-10-8 0 0Q9-12 25-12Q9-8 1 5Q-7-4-20-8Z"/>
+<path transform="translate(893 73) scale(0.56)" d="M-20-8Q-10-8 0 0Q9-12 25-12Q9-8 1 5Q-7-4-20-8Z"/>
+</g>
 <rect y="500" width="1600" height="300" fill="url(#lake)"/>
 <ellipse cx="870" cy="544" rx="275" ry="290" fill="url(#wake)"/>
 <g class="water0">
@@ -2595,11 +2595,11 @@
 </g>
 <g transform="translate(-447.36 0) scale(.8)"><g transform="translate(732 293) rotate(-49) scale(.805) translate(-738 -290)">
       <g id="art-object">
-      <path d="M594 218 671 277 672 298 591 366 607 291Z" fill="url(#f-copper)"/>
-      <path d="M594 218 652 258 613 290Z" fill="url(#f-amber)"/>
-      <path d="M613 290 652 258 673 287Z" fill="url(#f-beacon)"/>
+      <path d="M594 218 671 277 672 298 591 366 604 291Z" fill="url(#f-copper)"/>
+      <path d="M594 218 653 263 605 291Z" fill="url(#f-amber)"/>
+      <path d="M605 291 653 263 673 287Z" fill="url(#f-beacon)"/>
       <path d="M605 290 666 286 648 324 591 366Z" fill="url(#f-beacon)"/>
-      <path d="M613 293 640 306 591 366Z" fill="url(#f-amber)"/>
+      <path d="M605 290 640 306 591 366Z" fill="url(#f-amber)"/>
       <path d="M673 250 701 182 769 229 755 273Z" fill="url(#f-steel)"/>
       <path d="M701 182 731 245 769 228Z" fill="url(#f-ice)"/>
       <path d="M683 249 701 182 707 231Z" fill="url(#f-deep)"/>
@@ -2609,24 +2609,26 @@
       <path d="M667 252 734 220 768 219 745 237Z" fill="url(#f-ice)"/>
       <path d="M700 252 763 226 824 259 757 282Z" fill="url(#f-snow)"/>
       <path d="M633 288 696 253 756 282 706 307Z" fill="url(#f-azur)"/>
-      <path d="M633 288 706 307 765 360Q700 359 633 288Z" fill="url(#f-deep)"/>
+      <path d="M633 288 707 306 765 360Q700 359 633 288Z" fill="url(#f-deep)"/>
       <path d="M706 307 756 282 825 267 787 338 771 355Z" fill="url(#f-steel)"/>
       <path d="M788 258 766 283 827 271Z" fill="url(#f-ice)"/>
-      <path d="M761 217Q824 216 904 282L822 264Z" fill="url(#f-glint)"/>
+      <path d="M761 217Q824 216 904 282L821 265Z" fill="url(#f-glint)"/>
       <path d="M762 217 821 264 795 283 831 271Z" fill="url(#f-snow)"/>
-      <path d="M831 260 904 282 840 326 805 292Z" fill="url(#f-glint)"/>
+      <path d="M828 259 904 282 840 326 805 292Z" fill="url(#f-glint)"/>
       <path d="M765 356 805 292 840 326 805 345Z" fill="url(#f-azur)"/>
       <path d="M804 292 830 259 856 325Z" fill="url(#f-ice)"/>
       <path d="M818 289 850 244 825 253 802 286 818 328Z" fill="url(#f-deep)"/>
-      <path d="M847 326 902 282 882 304Z" fill="url(#f-beacon)"/>
-      <path d="M704 307 737 345 785 352 758 359Z" fill="url(#f-ice)"/>
+      <path d="M840 326 904 282Q885 306 840 326Z" fill="url(#f-beacon)"/>
+      <path d="M706 307 756 282 750 289Z" fill="url(#f-ice)"/>
       <path d="M786 292 704 341 723 369 765 345Z" fill="url(#f-copper)"/>
       <path d="M786 292 704 341 724 354Z" fill="url(#f-beacon)"/>
       <path d="M786 292 724 354 744 338Z" fill="url(#f-amber)"/>
-      <path d="M849 265 860 270 855 282 844 277Z" fill="url(#f-dusk)"/>
+      <circle cx="852" cy="273" r="9.8" fill="#FFD28B"/>
+      <circle cx="852" cy="273" r="7.9" fill="#091C31"/>
+      <circle cx="856" cy="271" r="2.2" fill="#EAF7FF"/>
       </g>
     </g>
-    <g transform="translate(46 -12)"><path d="M532 461Q662 434 782 463Q627 451 532 461Z" fill="url(#f-azur)"/>
+    <g transform="translate(46 -12)"><path d="M532 461Q662 434 782 463Q627 451 532 461ZM663 471 713 468 728 473ZM588 468 630 465 657 467Z" fill="url(#f-azur)"/>
     <path d="M556 452Q639 438 704 446M582 476Q686 492 834 450M661 457Q808 448 718 440M500 473Q497 454 577 446" fill="none" stroke="url(#f-glint)" stroke-width="2.3" opacity=".7"/>
     <path d="M571 409 616 448 587 442Z M612 403 636 445 619 433Z M674 428 646 451 677 436Z M537 431 582 450 559 448Z" fill="url(#f-ice)"/>
     <path d="M551 411 559 400 573 425Z M574 389 584 404 571 401Z M688 424 702 412 700 424Z M591 436 617 449 599 448Z" fill="url(#f-amber)"/></g></g>
