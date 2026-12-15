@@ -4,7 +4,7 @@ Drop poisoned shortcuts on SMB shares to coerce NTLM hashes
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/cover-dark.svg">
-  <img src="docs/assets/cover-light.svg" alt="Hash Bait. A folded steel fish breaks the surface of the lake at sunrise." width="100%">
+  <img src="docs/assets/cover-light.svg" alt="Hash Bait. A silver trout leaps through a spray of water above a mountain lake at sunrise." width="100%">
 </picture>
 
 ## Quick start
